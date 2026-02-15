@@ -90,6 +90,7 @@ import {
   findEmailPrompt as googleMailFindEmailPrompt,
   listLabelsPrompt as googleMailListLabelsPrompt,
   sendEmailPrompt as googleMailSendEmailPrompt,
+  getEmailPrompt as googleMailGetEmailPrompt,
   removeLabelFromEmailPrompt as googleMailRemoveLabelFromEmailPrompt,
 } from './prompts/google-mail';
 import {
@@ -345,6 +346,7 @@ import {
   findEmailParameters as googleMailFindEmailParameters,
   listLabelsParameters as googleMailListLabelsParameters,
   sendEmailParameters as googleMailSendEmailParameters,
+  getEmailParameters as googleMailGetEmailParameters,
   removeLabelFromEmailParameters as googleMailRemoveLabelFromEmailParameters,
 } from './parameters/google-mail';
 import {
@@ -1032,6 +1034,13 @@ const tools: Tool[] = [
     name: 'Gmail Send Email',
     description: googleMailSendEmailPrompt,
     parameters: googleMailSendEmailParameters,
+    actions: {},
+  },
+  {
+    method: 'google-mail_get_email',
+    name: 'Gmail Get Email',
+    description: googleMailGetEmailPrompt,
+    parameters: googleMailGetEmailParameters,
     actions: {},
   },
   {

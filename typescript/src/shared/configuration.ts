@@ -80,6 +80,7 @@ const ACCEPTED_ACTIONS: {[key: string]: string[]} = {
     'add-label-to-email',
     'create-draft',
     'find-email',
+    'get-email',
     'list-labels',
     'send-email',
     'remove-label-from-email',
